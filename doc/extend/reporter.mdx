@@ -17,7 +17,7 @@ parsing or running the scenario.
 
 <Anchor id="reporting-registration" />
 
-## Expose workload metrics
+## Expose Workload Metrics
 
 Subclass `ReportGenerationStrategy` and implement:
 
@@ -39,7 +39,7 @@ Use your own definition and strategy classes when adding a workload. Search uses
 
 <Anchor id="provide-inference-measurements" />
 
-## Provide inference measurements
+## Provide Inference Measurements
 
 Make the test definition inherit `InferenceReportProvider` from `cloudai.report_generator.inference_report`
 and implement `inference_reports(system, tr)` so shared reports recognize its inference measurements.
@@ -68,7 +68,7 @@ def metric_observations(self, system, tr):
 
 <Anchor id="reporting-configuration-implementation" />
 
-## Add a scenario report
+## Add a Scenario Report
 
 Implement `Reporter.generate()` in your report module. This minimal example writes the scenario name:
 

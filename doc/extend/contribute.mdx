@@ -1,13 +1,13 @@
 <Anchor id="develop-and-contribute" />
 
-Contributions are welcome, from a documentation fix to a new integration.
+Contributions are welcome—from small documentation fixes to entirely new integrations.
 
 - Share a workload, reporter, optimization agent, or execution backend you've built.
 - Improve an existing integration or fix a bug.
 - Add a public example or clarify a guide based on your experience.
 
-For a new feature or a substantial change, open an issue to discuss the use case with the team before implementing it.
-Keep each contribution focused, with validation appropriate to its behavior.
+For new features or larger changes, please open an issue first to discuss the use case with the team before you start implementing.
+Keep each contribution focused, and include validation appropriate to the change’s behavior.
 
 <Anchor id="prepare" />
 
@@ -19,7 +19,7 @@ Keep configurations backward compatible and examples free of internal resources 
 
 <Anchor id="check-a-change" />
 
-## Check a change
+## Check Changes
 
 ```bash
 uv run --locked --extra dev pytest tests/path_to_changed_behavior.py
@@ -31,8 +31,8 @@ Replace the paths with the tests and files affected by your change. Run `make -C
 
 <Anchor id="submit" />
 
-## Submit
+## Submit Changes
 
-Sign off commits and follow the pull-request template. Describe the user-visible behavior and validation performed.
-Update the relevant task guide or reference when public behavior changes. Keep runtime examples and their documentation
-linked so later changes can be validated together.
+Sign off your commits and follow the pull-request template. Clearly describe any user-visible behavior changes and the validation you ran.
+When public behavior changes, update the relevant task guide or reference.
+Keep runtime examples and their documentation paired so future updates can be validated together.
