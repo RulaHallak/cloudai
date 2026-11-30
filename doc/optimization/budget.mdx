@@ -4,7 +4,7 @@ Start with a small search space and estimate the cost before allocating resource
 
 <Anchor id="count-candidates" />
 
-## Count candidates
+## Count Candidates
 
 For grid search, multiply the number of choices in each independent dimension.
 Two algorithms and three message-size settings produce six candidates.
@@ -21,7 +21,7 @@ This dimension contributes two candidates. Built-in grid search proposes each co
 
 <Anchor id="estimate-allocation-cost" />
 
-## Estimate allocation cost
+## Estimate Allocation Cost
 
 ```text
 GPU-hours = sum(allocated GPUs × allocated seconds for each evaluation) / 3600
@@ -37,8 +37,8 @@ limit. See [constraint rejected proposals](/reference/agents#constraint-rejected
 
 <Anchor id="control-growth" />
 
-## Control growth
+## Control Growth
 
 Reduce dimensions and candidate counts first. Use short representative trials before expanding the space.
-For feedback-driven selection or early stopping, use [Add an optimization agent](/extend/agent) and verify the policy's budget behavior.
+For feedback-driven selection or early stopping, use [Add Optimization Agent](/extend/agent) and verify the policy's budget behavior.
 CloudAI's public agent interface permits custom policies; the framework does not imply a universal monetary or GPU-hour cap.

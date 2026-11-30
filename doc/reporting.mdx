@@ -12,8 +12,8 @@ Open the results directory printed by CloudAI. Start with execution status, then
 
 Compare only results with compatible model, workload, resources, input sizes, units, and measurement conditions.
 For a failed or incomplete run, follow [Troubleshooting](/troubleshooting) before interpreting its measurements.
-Use [CLI reference](/reference/cli) to regenerate reports from saved output, [Pareto Frontiers](/pareto-frontiers) for trade-offs,
-and [Publish results and integrate with CI](/automation/publish) to publish artifacts.
+Use [CLI reference](/reference/cli) to regenerate reports from saved output, [Compare Trade-offs](/pareto-frontiers) for trade-offs,
+and [Publish Results](/automation/publish) to publish artifacts.
 
 <Anchor id="reporting-overview" />
 
@@ -214,7 +214,7 @@ affecting execution.
 ## General Flow
 
 - All reports should be registered via `Registry()` (`.add_report()` or `.add_scenario_report()`)
-- Scenario reports are configurable via system config (Slurm-only for now) and scenario config
+- Scenario reports are configurable via system config and scenario config
 - Configuration in a scenario config has the highest priority. Next, system config is checked. Then it defaults to report config from the registry
 - Finally, the report is generated (or not) according to this final config
 
@@ -230,7 +230,7 @@ Only scenario-level reports can be configured.
 
 </Note>
 
-Enabling or disabling a report needs to be done in the system configuration:
+Enable, disable, or configure a report in the system TOML or scenario TOML:
 
 ```toml
 [reports]
@@ -245,7 +245,7 @@ The `junit` reporter is disabled by default. When enabled:
 - Emits a test case for every regular iteration and DSE step.
 - Includes pass/fail status, failure details, available scheduler duration, and stdout/stderr.
 
-Use the artifact with CI systems that accept JUnit XML, following [Publish results and integrate with CI](/automation/publish).
+Use the artifact with CI systems that accept JUnit XML, following [Publish Results](/automation/publish).
 
 <Anchor id="speed-of-light-comparisons" />
 

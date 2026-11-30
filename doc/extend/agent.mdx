@@ -4,7 +4,7 @@ Implement a selection policy when grid search does not fit your search space or 
 
 <Anchor id="use-the-public-lifecycle" />
 
-## Use the public lifecycle
+## Use the Public Lifecycle
 
 Subclass `BaseAgent` from `cloudai.configurator.base_agent` and provide its configuration model.
 Start from `GridSearchAgent` for a complete working implementation, then change selection and feedback handling.
@@ -24,7 +24,7 @@ Agents that override `run` must preserve its success/failure contract.
 
 <Anchor id="package-the-integration" />
 
-## Package the integration
+## Package the Integration
 
 CloudAI discovers installed packages through the `cloudai.agents` entry-point group. For example, in your package's
 `pyproject.toml`:
@@ -41,7 +41,7 @@ see [Agent and search settings](/reference/agents).
 
 <Anchor id="verify-the-policy" />
 
-## Verify the policy
+## Verify the Policy
 
 Test action validity, observation ordering, deterministic seeding where supported, missing metrics, and termination.
 Demonstrate that the stopping policy respects the budget you document. Distinguish a recoverable workload failure from

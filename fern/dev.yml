@@ -1,77 +1,77 @@
 navigation:
-- page: CloudAI
+- page: CloudAI Benchmark Framework Documentation
   path: ../doc/index.mdx
   slug: /
-- section: Get started
+- section: Getting Started
   skip-slug: true
   contents:
   - page: Install CloudAI
     path: ../doc/getting-started.mdx
     slug: getting-started
-  - page: Run your first experiment
+  - page: Run an Experiment
     path: ../doc/tutorial.mdx
     slug: tutorial
-  - page: Understand experiment configuration
+  - page: Experiment Configuration
     path: ../doc/guides/configuration.mdx
     slug: guides/configuration
   path: ../doc/start/index.mdx
-- section: Run experiments
+- section: Experiments
   skip-slug: true
   contents:
-  - page: Set up your execution environment
+  - page: Execution Environments
     path: ../doc/guides/environment.mdx
     slug: guides/environment
-  - page: Run on Slurm
+  - page: Slurm
     path: ../doc/guides/slurm.mdx
     slug: guides/slurm
-  - page: Run on Kubernetes
+  - page: Kubernetes
     path: ../doc/guides/kubernetes.mdx
     slug: guides/kubernetes
-  - page: Compose a scenario
+  - page: Scenarios
     path: ../doc/guides/scenarios.mdx
     slug: guides/scenarios
-  - page: Prepare and clean up with hooks
+  - page: Hooks
     path: ../doc/guides/hooks.mdx
     slug: guides/hooks
-  - page: Prepare model weights
+  - page: Model Weights
     path: ../doc/guides/model-access.mdx
     slug: guides/model-access
-  - page: Prepare workload prerequisites
+  - page: Workload Prerequisites
     path: ../doc/workloads/workloads-requirements-installation.mdx
     slug: workloads/workloads-requirements-installation
-  - page: Inspect commands before execution
+  - page: Command Preview
     path: ../doc/guides/preview.mdx
     slug: guides/preview
-  - page: Read results and generate reports
+  - page: Results and Reports
     path: ../doc/reporting.mdx
     slug: reporting
   path: ../doc/guides/index.mdx
-- section: Optimize configurations
+- section: Optimize Configurations
   skip-slug: true
   contents:
-  - page: Run a configuration search
+  - page: Configuration Search
     path: ../doc/optimization/search.mdx
     slug: optimization/search
-  - page: Choose an objective and search space
+  - page: Search Objectives
     path: ../doc/optimization/objectives.mdx
     slug: optimization/objectives
-  - page: Plan compute usage
+  - page: Compute Usage
     path: ../doc/optimization/budget.mdx
     slug: optimization/budget
-  - page: Compare trade-offs and reuse configurations
+  - page: Compare Trade-offs
     path: ../doc/pareto-frontiers.mdx
     slug: pareto-frontiers
   path: ../doc/optimization/index.mdx
-- section: Automate experiments
+- section: Experiment Automation
   skip-slug: true
   contents:
-  - page: Run experiments with Python
+  - page: Run Experiments with Python
     path: ../doc/automation/python.mdx
     slug: automation/python
-  - page: Handle results and failures
+  - page: Results
     path: ../doc/automation/failures.mdx
     slug: automation/failures
-  - page: Publish results and integrate with CI
+  - page: Publish Results
     path: ../doc/automation/publish.mdx
     slug: automation/publish
   path: ../doc/automation/index.mdx
@@ -182,26 +182,26 @@ navigation:
 - section: Extend CloudAI
   skip-slug: true
   contents:
-  - page: Architecture and extension points
+  - page: Architecture
     path: ../doc/development.mdx
     slug: development
-  - page: Add a workload
+  - page: Add Workload
     path: ../doc/extend/workload.mdx
     slug: extend/workload
-  - page: Add a reporter
+  - page: Add Reporter
     path: ../doc/extend/reporter.mdx
     slug: extend/reporter
-  - page: Add an optimization agent
+  - page: Add Optimization Agent
     path: ../doc/extend/agent.mdx
     slug: extend/agent
-  - page: Add an execution system or runner
+  - page: Add Execution System
     path: ../doc/extend/system.mdx
     slug: extend/system
-  - page: Develop and contribute
+  - page: Develop and Contribute
     path: ../doc/extend/contribute.mdx
     slug: extend/contribute
   path: ../doc/extend/index.mdx
-- section: Reference
+- section: References
   skip-slug: true
   contents:
   - page: CLI reference

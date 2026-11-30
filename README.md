@@ -200,7 +200,7 @@ Open the results directory printed by CloudAI:
 
 Keep model, input, resource, and measurement conditions consistent when comparing configurations.
 
-## Optimize configurations
+## Optimize Configurations
 
 Evaluate a grid of choices, or connect an agent that selects the next experiment from measured feedback.
 Custom agents control stopping according to their compute-budget policy.

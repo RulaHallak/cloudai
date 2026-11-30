@@ -4,28 +4,28 @@ Add a backend when CloudAI must execute experiments through another scheduler or
 
 <Anchor id="follow-an-existing-backend" />
 
-## Follow an existing backend
+## Follow an Existing Backend
 
 Read `src/cloudai/systems/standalone` for local process execution and `src/cloudai/systems/slurm` for scheduled
 execution. Identify the system model, runner, installer, and workload execution strategies before writing a new backend.
 
 <Anchor id="connect-the-components" />
 
-## Connect the components
+## Connect the Components
 
-- Define the system’s configuration and implement `update`, `is_job_running`, `is_job_completed`, and `kill`.
-- Implement submission, scheduling, and result-path handling in the runner; delegate status checks and cancellation to the system.
-- Provide prerequisite installation appropriate to the environment.
+- Define the system configuration and implement `update`, `is_job_running`, `is_job_completed`, and `kill`.
+- In the runner, implement submission, scheduling, and result-directory handling; delegate status checks and cancellation to the system implementation.
+- Provide environment-appropriate prerequisite installation steps.
 - Register the system, runner, and installer with `Registry` in the startup registration path.
-- Register workload strategies for that system and declare their compatibility explicitly.
+- Register workload strategies for the system and explicitly declare compatibility.
 
-Import shared interfaces from `cloudai.core` and respect the core's dependency boundaries.
-An execution backend and a workload adapter solve different parts of the task; verify both together.
+Import shared interfaces from `cloudai.core` and respect the core dependency boundaries.
+The execution backend and the workload adapter address different concerns—test and validate both together.
 
 <Anchor id="verify-behavior" />
 
-## Verify behavior
+## Verify Behavior
 
-Cover submission failure, queued and running states, completion, cancellation, and output collection.
-Document path visibility, resource allocation, authentication, and supported workloads. Preserve the structured
-experiment output consumed by [Automate experiments](/automation/index). Follow [Develop and contribute](/extend/contribute) for repository conventions.
+Cover submission failures, queued and running states, completion, cancellation, and output collection.
+Document result-path visibility, resource allocation, authentication, and supported workloads. Preserve the structured
+experiment output consumed by [Experiment Automation](/automation/index). Follow [Develop and Contribute](/extend/contribute) for repository conventions.
